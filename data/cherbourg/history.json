@@ -4887,28 +4887,31 @@
           "obs": 0.6,
           "ia": 0.5409,
           "baseline": 0.7
-        }
-      ],
-      "mae_ia": 0.0875,
-      "mae_baseline": 0.1353,
-      "n_points": 38,
-      "max_lead_h": 38,
-      "pending": [
+        },
         {
           "t": "2026-11-30T21:00:00Z",
+          "obs": 0.8,
           "ia": 0.5522,
           "baseline": 0.72
         },
         {
           "t": "2026-11-30T22:00:00Z",
+          "obs": 0.8,
           "ia": 0.5766,
           "baseline": 0.76
         },
         {
           "t": "2026-11-30T23:00:00Z",
+          "obs": 0.8,
           "ia": 0.5718,
           "baseline": 0.78
-        },
+        }
+      ],
+      "mae_ia": 0.0981,
+      "mae_baseline": 0.1288,
+      "n_points": 41,
+      "max_lead_h": 41,
+      "pending": [
         {
           "t": "2026-12-01T00:00:00Z",
           "ia": 0.5436,
@@ -4945,7 +4948,6 @@
           "baseline": 0.92
         }
       ],
-      "baseline_model": "ewam",
       "peaks": {
         "n": 0,
         "events": 0,
@@ -4954,28 +4956,13 @@
         "false_alarms": 0,
         "brier": 0.0,
         "brier_clim": 0.0,
-        "n_band": 38,
+        "n_band": 41,
         "covered": 32
       },
       "peaks_pending": {
         "threshold_p90": 1.2,
         "clim": 0.1024,
         "points": [
-          {
-            "t": "2026-11-30T21:00:00Z",
-            "p_exceed": null,
-            "p90_upper": 0.6529
-          },
-          {
-            "t": "2026-11-30T22:00:00Z",
-            "p_exceed": null,
-            "p90_upper": 0.6317
-          },
-          {
-            "t": "2026-11-30T23:00:00Z",
-            "p_exceed": null,
-            "p90_upper": 0.6016
-          },
           {
             "t": "2026-12-01T00:00:00Z",
             "p_exceed": null,
@@ -5012,7 +4999,8 @@
             "p90_upper": 0.7391
           }
         ]
-      }
+      },
+      "baseline_model": "ewam"
     }
   ]
 }
