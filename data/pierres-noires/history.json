@@ -22754,42 +22754,30 @@
           "obs": 3.0,
           "ia": 3.0089,
           "baseline": 3.28
-        }
-      ],
-      "mae_ia": 0.2416,
-      "mae_baseline": 0.2779,
-      "n_points": 47,
-      "max_lead_h": 47,
-      "pending": [
+        },
         {
           "t": "2026-12-02T06:00:00Z",
+          "obs": 3.0,
           "ia": 3.0059,
           "baseline": 3.3
         }
       ],
-      "baseline_model": "ncep_gfswave025",
+      "mae_ia": 0.2367,
+      "mae_baseline": 0.2783,
+      "n_points": 48,
+      "max_lead_h": 48,
       "peaks": {
-        "n": 47,
+        "n": 48,
         "events": 17,
         "hits": 9,
         "misses": 8,
         "false_alarms": 0,
-        "brier": 6.663276150000001,
-        "brier_clim": 13.965089029999994,
+        "brier": 6.663277590000001,
+        "brier_clim": 13.975967519999994,
         "n_band": 0,
         "covered": 0
       },
-      "peaks_pending": {
-        "threshold_p90": 3.5,
-        "clim": 0.1043,
-        "points": [
-          {
-            "t": "2026-12-02T06:00:00Z",
-            "p_exceed": 0.0012,
-            "p90_upper": null
-          }
-        ]
-      }
+      "baseline_model": "ncep_gfswave025"
     }
   ]
 }
