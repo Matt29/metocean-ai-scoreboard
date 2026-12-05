@@ -27761,23 +27761,25 @@
           "obs": 3.9,
           "ia": 2.6461,
           "baseline": 1.8
-        }
-      ],
-      "mae_ia": 1.157,
-      "mae_baseline": 1.4469,
-      "n_points": 35,
-      "max_lead_h": 35,
-      "pending": [
+        },
         {
           "t": "2026-12-05T18:00:00Z",
+          "obs": 1.4,
           "ia": 2.6116,
           "baseline": 2.3
         },
         {
           "t": "2026-12-05T19:00:00Z",
+          "obs": 1.4,
           "ia": 3.039,
           "baseline": 2.0
-        },
+        }
+      ],
+      "mae_ia": 1.1715,
+      "mae_baseline": 1.4092,
+      "n_points": 37,
+      "max_lead_h": 37,
+      "pending": [
         {
           "t": "2026-12-05T20:00:00Z",
           "ia": 4.0512,
@@ -27834,32 +27836,21 @@
           "baseline": 4.34
         }
       ],
-      "baseline_model": "meteofrance_arpege_europe",
       "peaks": {
-        "n": 35,
+        "n": 37,
         "events": 0,
         "hits": 0,
         "misses": 0,
         "false_alarms": 0,
         "brier": 4.900000000000001e-07,
-        "brier_clim": 0.35632834999999996,
-        "n_band": 35,
-        "covered": 26
+        "brier_clim": 0.37668997,
+        "n_band": 37,
+        "covered": 28
       },
       "peaks_pending": {
         "threshold_p90": 10.9,
         "clim": 0.1009,
         "points": [
-          {
-            "t": "2026-12-05T18:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": 4.5741
-          },
-          {
-            "t": "2026-12-05T19:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": 4.2987
-          },
           {
             "t": "2026-12-05T20:00:00Z",
             "p_exceed": 0.0001,
@@ -27916,7 +27907,8 @@
             "p90_upper": 7.2405
           }
         ]
-      }
+      },
+      "baseline_model": "meteofrance_arpege_europe"
     }
   ]
 }
