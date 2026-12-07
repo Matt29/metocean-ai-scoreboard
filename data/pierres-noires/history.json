@@ -22797,28 +22797,31 @@
           "obs": 0.7,
           "ia": 0.7711,
           "baseline": 0.8
-        }
-      ],
-      "mae_ia": 0.1493,
-      "mae_baseline": 0.1195,
-      "n_points": 39,
-      "max_lead_h": 39,
-      "pending": [
+        },
         {
           "t": "2026-12-07T22:00:00Z",
+          "obs": 0.7,
           "ia": 0.763,
           "baseline": 0.8
         },
         {
           "t": "2026-12-07T23:00:00Z",
+          "obs": 0.6,
           "ia": 0.7531,
           "baseline": 0.8
         },
         {
           "t": "2026-12-08T00:00:00Z",
+          "obs": 0.6,
           "ia": 0.7283,
           "baseline": 0.8
-        },
+        }
+      ],
+      "mae_ia": 0.1468,
+      "mae_baseline": 0.1229,
+      "n_points": 42,
+      "max_lead_h": 42,
+      "pending": [
         {
           "t": "2026-12-08T01:00:00Z",
           "ia": 0.7404,
@@ -22850,15 +22853,14 @@
           "baseline": 0.82
         }
       ],
-      "baseline_model": "ncep_gfswave025",
       "peaks": {
-        "n": 39,
+        "n": 42,
         "events": 0,
         "hits": 0,
         "misses": 0,
         "false_alarms": 0,
         "brier": 0.0,
-        "brier_clim": 0.42426111000000016,
+        "brier_clim": 0.45689658000000016,
         "n_band": 0,
         "covered": 0
       },
@@ -22866,21 +22868,6 @@
         "threshold_p90": 3.5,
         "clim": 0.1043,
         "points": [
-          {
-            "t": "2026-12-07T22:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-07T23:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-08T00:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
           {
             "t": "2026-12-08T01:00:00Z",
             "p_exceed": 0.0,
@@ -22912,7 +22899,8 @@
             "p90_upper": null
           }
         ]
-      }
+      },
+      "baseline_model": "ncep_gfswave025"
     }
   ]
 }
