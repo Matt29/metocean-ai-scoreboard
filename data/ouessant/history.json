@@ -27537,70 +27537,46 @@
           "obs": 9.9,
           "ia": 7.5122,
           "baseline": 7.12
-        }
-      ],
-      "mae_ia": 1.0786,
-      "mae_baseline": 1.573,
-      "n_points": 44,
-      "max_lead_h": 44,
-      "pending": [
+        },
         {
           "t": "2026-12-13T03:00:00Z",
+          "obs": 8.0,
           "ia": 7.5383,
           "baseline": 7.38
         },
         {
           "t": "2026-12-13T04:00:00Z",
+          "obs": 7.0,
           "ia": 6.6939,
           "baseline": 5.66
         },
         {
           "t": "2026-12-13T05:00:00Z",
+          "obs": 4.8,
           "ia": 6.3444,
           "baseline": 5.17
         },
         {
           "t": "2026-12-13T06:00:00Z",
+          "obs": 5.1,
           "ia": 5.9487,
           "baseline": 5.09
         }
       ],
+      "mae_ia": 1.0545,
+      "mae_baseline": 1.4906,
+      "n_points": 48,
+      "max_lead_h": 48,
       "peaks": {
-        "n": 44,
+        "n": 48,
         "events": 0,
         "hits": 0,
         "misses": 0,
         "false_alarms": 0,
-        "brier": 4.8370000000000006e-05,
-        "brier_clim": 0.46317743999999994,
+        "brier": 4.839000000000001e-05,
+        "brier_clim": 0.5052844799999999,
         "n_band": 0,
         "covered": 0
-      },
-      "peaks_pending": {
-        "threshold_p90": 12.6,
-        "clim": 0.1026,
-        "points": [
-          {
-            "t": "2026-12-13T03:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T04:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T05:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T06:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          }
-        ]
       },
       "baseline_model": "meteofrance_arpege_europe"
     },
@@ -27727,118 +27703,139 @@
           "obs": 9.9,
           "ia": 8.4934,
           "baseline": 9.76
-        }
-      ],
-      "mae_ia": 0.8196,
-      "mae_baseline": 1.0355,
-      "n_points": 20,
-      "max_lead_h": 20,
-      "pending": [
+        },
         {
           "t": "2026-12-13T03:00:00Z",
+          "obs": 8.0,
           "ia": 7.2746,
           "baseline": 6.8
         },
         {
           "t": "2026-12-13T04:00:00Z",
+          "obs": 7.0,
           "ia": 6.2022,
           "baseline": 6.64
         },
         {
           "t": "2026-12-13T05:00:00Z",
+          "obs": 4.8,
           "ia": 5.7563,
           "baseline": 6.21
         },
         {
           "t": "2026-12-13T06:00:00Z",
+          "obs": 5.1,
           "ia": 5.2375,
           "baseline": 5.28
         },
         {
           "t": "2026-12-13T07:00:00Z",
+          "obs": 4.1,
           "ia": 4.77,
           "baseline": 4.79
         },
         {
           "t": "2026-12-13T08:00:00Z",
+          "obs": 3.2,
           "ia": 4.8325,
           "baseline": 4.72
         },
         {
           "t": "2026-12-13T09:00:00Z",
+          "obs": 3.6,
           "ia": 4.9427,
           "baseline": 4.48
         },
         {
           "t": "2026-12-13T10:00:00Z",
+          "obs": 3.6,
           "ia": 4.6335,
           "baseline": 4.03
         },
         {
           "t": "2026-12-13T11:00:00Z",
+          "obs": 4.5,
           "ia": 4.3227,
           "baseline": 3.68
         },
         {
           "t": "2026-12-13T12:00:00Z",
+          "obs": 5.0,
           "ia": 4.2705,
           "baseline": 3.92
         },
         {
           "t": "2026-12-13T13:00:00Z",
+          "obs": 5.4,
           "ia": 3.6507,
           "baseline": 2.98
         },
         {
           "t": "2026-12-13T14:00:00Z",
+          "obs": 4.6,
           "ia": 3.7811,
           "baseline": 3.61
         },
         {
           "t": "2026-12-13T15:00:00Z",
+          "obs": 5.3,
           "ia": 4.0919,
           "baseline": 4.07
         },
         {
           "t": "2026-12-13T16:00:00Z",
+          "obs": 4.7,
           "ia": 4.0892,
           "baseline": 3.62
         },
         {
           "t": "2026-12-13T17:00:00Z",
+          "obs": 3.7,
           "ia": 4.1221,
           "baseline": 2.45
         },
         {
           "t": "2026-12-13T18:00:00Z",
+          "obs": 3.4,
           "ia": 4.16,
           "baseline": 3.47
         },
         {
           "t": "2026-12-13T19:00:00Z",
+          "obs": 4.2,
           "ia": 4.2338,
           "baseline": 4.07
         },
         {
           "t": "2026-12-13T20:00:00Z",
+          "obs": 5.3,
           "ia": 3.6156,
           "baseline": 3.34
         },
         {
           "t": "2026-12-13T21:00:00Z",
+          "obs": 5.4,
           "ia": 3.786,
           "baseline": 3.88
         },
         {
           "t": "2026-12-13T22:00:00Z",
+          "obs": 5.2,
           "ia": 4.456,
           "baseline": 4.94
         },
         {
           "t": "2026-12-13T23:00:00Z",
+          "obs": 5.2,
           "ia": 5.0046,
           "baseline": 6.1
-        },
+        }
+      ],
+      "mae_ia": 0.8399,
+      "mae_baseline": 1.0022,
+      "n_points": 41,
+      "max_lead_h": 41,
+      "pending": [
         {
           "t": "2026-12-14T00:00:00Z",
           "ia": 5.5461,
@@ -27875,15 +27872,14 @@
           "baseline": 7.99
         }
       ],
-      "baseline_model": "meteofrance_arpege_europe",
       "peaks": {
-        "n": 20,
+        "n": 41,
         "events": 0,
         "hits": 0,
         "misses": 0,
         "false_alarms": 0,
-        "brier": 6.6799999999999996e-06,
-        "brier_clim": 0.21053519999999998,
+        "brier": 6.6899999999999995e-06,
+        "brier_clim": 0.4315971599999999,
         "n_band": 0,
         "covered": 0
       },
@@ -27891,111 +27887,6 @@
         "threshold_p90": 12.6,
         "clim": 0.1026,
         "points": [
-          {
-            "t": "2026-12-13T03:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T04:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T05:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T06:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T07:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T08:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T09:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T10:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T11:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T12:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T13:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T14:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T15:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T16:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T17:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T18:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T19:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T20:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T21:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T22:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-13T23:00:00Z",
-            "p_exceed": 0.0,
-            "p90_upper": null
-          },
           {
             "t": "2026-12-14T00:00:00Z",
             "p_exceed": 0.0,
@@ -28032,7 +27923,8 @@
             "p90_upper": null
           }
         ]
-      }
+      },
+      "baseline_model": "meteofrance_arpege_europe"
     }
   ]
 }
