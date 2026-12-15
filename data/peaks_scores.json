@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T06:00:00Z",
+  "updated": "2026-12-15T06:00:00Z",
   "stations": [
     {
       "id": "pierres-noires",
       "threshold_p90": 3.5,
       "alert_30d": {
-        "n_events": 215,
+        "n_events": 210,
         "n_days": 28,
-        "pod": 0.7534883720930232,
+        "pod": 0.7714285714285715,
         "far": 0.024096385542168676,
-        "bss_clim": 0.7277262546703904
+        "bss_clim": 0.7475000804120793
       },
       "band_30d": null,
       "alert_90d": {
         "n_events": 283,
-        "n_days": 82,
+        "n_days": 83,
         "pod": 0.7243816254416962,
         "far": 0.04205607476635514,
-        "bss_clim": 0.7208949940020246
+        "bss_clim": 0.7213517946005359
       },
       "band_90d": null
     },
@@ -26,19 +26,19 @@
       "id": "belle-ile",
       "threshold_p90": 3.25,
       "alert_30d": {
-        "n_events": 235,
+        "n_events": 222,
         "n_days": 28,
-        "pod": 0.948936170212766,
-        "far": 0.04700854700854701,
-        "bss_clim": 0.8940515189751287
+        "pod": 0.9459459459459459,
+        "far": 0.049773755656108594,
+        "bss_clim": 0.8893203681722905
       },
       "band_30d": null,
       "alert_90d": {
         "n_events": 271,
-        "n_days": 82,
+        "n_days": 83,
         "pod": 0.933579335793358,
         "far": 0.05947955390334572,
-        "bss_clim": 0.8823083404884232
+        "bss_clim": 0.882500631545259
       },
       "band_90d": null
     },
@@ -47,30 +47,30 @@
       "threshold_p90": 1.2,
       "alert_30d": null,
       "band_30d": {
-        "coverage_published": 0.8412213740458016,
-        "n_points": 1310,
+        "coverage_published": 0.8266871165644172,
+        "n_points": 1304,
         "n_days": 28
       },
       "alert_90d": null,
       "band_90d": {
-        "coverage_published": 0.8409425625920471,
-        "n_points": 1358,
-        "n_days": 29
+        "coverage_published": 0.8278571428571428,
+        "n_points": 1400,
+        "n_days": 30
       }
     },
     {
       "id": "brest",
       "threshold_p90": 0.20171120650075824,
       "alert_30d": {
-        "n_events": 200,
+        "n_events": 197,
         "n_days": 29,
-        "pod": 0.615,
-        "far": 0.22641509433962265,
-        "bss_clim": 0.5199478497119816
+        "pod": 0.6192893401015228,
+        "far": 0.21794871794871795,
+        "bss_clim": 0.5299446948726934
       },
       "band_30d": {
-        "coverage_published": 0.8757352941176471,
-        "n_points": 1360,
+        "coverage_published": 0.876099706744868,
+        "n_points": 1364,
         "n_days": 29
       },
       "alert_90d": {
@@ -78,11 +78,11 @@
         "n_days": 89,
         "pod": 0.46688741721854304,
         "far": 0.25,
-        "bss_clim": 0.39916019816901416
+        "bss_clim": 0.399244811751866
       },
       "band_90d": {
-        "coverage_published": 0.8563679245283019,
-        "n_points": 4240,
+        "coverage_published": 0.8567389255419415,
+        "n_points": 4244,
         "n_days": 89
       }
     },
@@ -90,27 +90,27 @@
       "id": "saint-malo",
       "threshold_p90": 0.25501612445205524,
       "alert_30d": {
-        "n_events": 234,
+        "n_events": 233,
         "n_days": 28,
-        "pod": 0.4188034188034188,
+        "pod": 0.4206008583690987,
         "far": 0.24615384615384617,
-        "bss_clim": 0.36011797274361024
+        "bss_clim": 0.3635167512761486
       },
       "band_30d": {
-        "coverage_published": 0.8208841463414634,
-        "n_points": 1312,
+        "coverage_published": 0.8263785394932935,
+        "n_points": 1342,
         "n_days": 28
       },
       "alert_90d": {
-        "n_events": 433,
+        "n_events": 432,
         "n_days": 88,
-        "pod": 0.3510392609699769,
+        "pod": 0.35185185185185186,
         "far": 0.2727272727272727,
-        "bss_clim": 0.30920642470127735
+        "bss_clim": 0.31089196993450585
       },
       "band_90d": {
-        "coverage_published": 0.8299141221374046,
-        "n_points": 4192,
+        "coverage_published": 0.8315963998105164,
+        "n_points": 4222,
         "n_days": 88
       }
     },
@@ -118,11 +118,11 @@
       "id": "ouessant",
       "threshold_p90": 12.6,
       "alert_30d": {
-        "n_events": 248,
+        "n_events": 243,
         "n_days": 29,
-        "pod": 0.6290322580645161,
-        "far": 0.1958762886597938,
-        "bss_clim": 0.5650704521680832
+        "pod": 0.6337448559670782,
+        "far": 0.18947368421052632,
+        "bss_clim": 0.5733793145905621
       },
       "band_30d": null,
       "alert_90d": {
@@ -130,7 +130,7 @@
         "n_days": 89,
         "pod": 0.6884875846501128,
         "far": 0.24129353233830847,
-        "bss_clim": 0.5863142724947543
+        "bss_clim": 0.5863555720389197
       },
       "band_90d": null
     },
@@ -138,19 +138,19 @@
       "id": "dieppe",
       "threshold_p90": 8.0,
       "alert_30d": {
-        "n_events": 138,
+        "n_events": 133,
         "n_days": 29,
-        "pod": 0.8260869565217391,
-        "far": 0.3333333333333333,
-        "bss_clim": 0.5197163746022087
+        "pod": 0.8195488721804511,
+        "far": 0.3353658536585366,
+        "bss_clim": 0.516510256939327
       },
       "band_30d": null,
       "alert_90d": {
-        "n_events": 529,
+        "n_events": 522,
         "n_days": 89,
-        "pod": 0.7088846880907372,
-        "far": 0.20718816067653276,
-        "bss_clim": 0.5885247001330055
+        "pod": 0.7145593869731801,
+        "far": 0.20638297872340425,
+        "bss_clim": 0.5935835960707472
       },
       "band_90d": null
     },
@@ -158,15 +158,15 @@
       "id": "cherbourg-vent",
       "threshold_p90": 10.9,
       "alert_30d": {
-        "n_events": 96,
+        "n_events": 95,
         "n_days": 29,
-        "pod": 0.6666666666666666,
+        "pod": 0.6736842105263158,
         "far": 0.49206349206349204,
-        "bss_clim": 0.2142918543427056
+        "bss_clim": 0.21911165435293878
       },
       "band_30d": {
-        "coverage_published": 0.8536764705882353,
-        "n_points": 1360,
+        "coverage_published": 0.8570381231671554,
+        "n_points": 1364,
         "n_days": 29
       },
       "alert_90d": {
@@ -174,11 +174,11 @@
         "n_days": 89,
         "pod": 0.7654075546719682,
         "far": 0.2749529190207156,
-        "bss_clim": 0.5696709113215199
+        "bss_clim": 0.5697087620088579
       },
       "band_90d": {
-        "coverage_published": 0.8639150943396227,
-        "n_points": 4240,
+        "coverage_published": 0.8649858623939679,
+        "n_points": 4244,
         "n_days": 89
       }
     }
