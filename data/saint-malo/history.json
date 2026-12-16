@@ -26809,18 +26809,19 @@
           "obs": 4.7445,
           "ia": 6.4644,
           "baseline": 6.4833
-        }
-      ],
-      "mae_ia": 0.1441,
-      "mae_baseline": 0.1728,
-      "n_points": 37,
-      "max_lead_h": 37,
-      "pending": [
+        },
         {
           "t": "2026-12-16T20:00:00Z",
+          "obs": 6.1928,
           "ia": 7.9545,
           "baseline": 7.935
-        },
+        }
+      ],
+      "mae_ia": 0.1867,
+      "mae_baseline": 0.2141,
+      "n_points": 38,
+      "max_lead_h": 38,
+      "pending": [
         {
           "t": "2026-12-16T21:00:00Z",
           "ia": 9.0532,
@@ -26873,26 +26874,20 @@
         }
       ],
       "peaks": {
-        "n": 37,
+        "n": 38,
         "events": 0,
         "hits": 0,
         "misses": 0,
         "false_alarms": 0,
-        "brier": 0.00070562,
-        "brier_clim": 0.37000000000000016,
-        "n_band": 37,
-        "covered": 34
+        "brier": 0.00100838,
+        "brier_clim": 0.38000000000000017,
+        "n_band": 38,
+        "covered": 35
       },
       "peaks_pending": {
         "threshold_p90": 0.25501612445205524,
         "clim": 0.1,
         "points": [
-          {
-            "t": "2026-12-16T20:00:00Z",
-            "p_exceed": 0.0174,
-            "p90_upper": 8.0203,
-            "baseline": 7.935
-          },
           {
             "t": "2026-12-16T21:00:00Z",
             "p_exceed": 0.016,
