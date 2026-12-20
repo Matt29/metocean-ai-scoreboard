@@ -1,10 +1,20 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T06:00:00Z",
+  "updated": "2026-12-20T06:00:00Z",
   "stations": [
     {
       "id": "pierres-noires",
       "episodes": [
+        {
+          "date": "2026-12-18",
+          "obs_peak": 7.2,
+          "t_peak": "2026-12-19T14:00:00Z",
+          "ia_at_peak": 7.3498,
+          "baseline_at_peak": 7.1,
+          "peak_error_ia": 0.1498,
+          "peak_error_baseline": -0.1,
+          "baseline_model": "ncep_gfswave025"
+        },
         {
           "date": "2026-11-17",
           "obs_peak": 6.2,
@@ -24,22 +34,22 @@
           "peak_error_ia": -0.3263,
           "peak_error_baseline": -0.94,
           "baseline_model": "ncep_gfswave025"
-        },
-        {
-          "date": "2026-11-19",
-          "obs_peak": 5.9,
-          "t_peak": "2026-11-19T23:00:00Z",
-          "ia_at_peak": 5.4553,
-          "baseline_at_peak": 5.06,
-          "peak_error_ia": -0.4447,
-          "peak_error_baseline": -0.84,
-          "baseline_model": "ncep_gfswave025"
         }
       ]
     },
     {
       "id": "belle-ile",
       "episodes": [
+        {
+          "date": "2026-12-18",
+          "obs_peak": 7.9,
+          "t_peak": "2026-12-19T18:00:00Z",
+          "ia_at_peak": 6.8372,
+          "baseline_at_peak": 8.08,
+          "peak_error_ia": -1.0628,
+          "peak_error_baseline": 0.18,
+          "baseline_model": "ewam"
+        },
         {
           "date": "2026-11-18",
           "obs_peak": 5.9,
@@ -58,16 +68,6 @@
           "baseline_at_peak": 5.46,
           "peak_error_ia": -0.2208,
           "peak_error_baseline": -0.44,
-          "baseline_model": "ewam"
-        },
-        {
-          "date": "2026-11-17",
-          "obs_peak": 5.8,
-          "t_peak": "2026-11-18T14:00:00Z",
-          "ia_at_peak": 5.5592,
-          "baseline_at_peak": 4.72,
-          "peak_error_ia": -0.2408,
-          "peak_error_baseline": -1.08,
           "baseline_model": "ewam"
         }
       ]
@@ -96,13 +96,13 @@
           "baseline_model": "ewam"
         },
         {
-          "date": "2026-11-19",
-          "obs_peak": 1.9,
-          "t_peak": "2026-11-20T09:00:00Z",
-          "ia_at_peak": 1.6973,
-          "baseline_at_peak": 1.78,
-          "peak_error_ia": -0.2027,
-          "peak_error_baseline": -0.12,
+          "date": "2026-12-18",
+          "obs_peak": 2.0,
+          "t_peak": "2026-12-20T06:00:00Z",
+          "ia_at_peak": 1.7346,
+          "baseline_at_peak": 1.76,
+          "peak_error_ia": -0.2654,
+          "peak_error_baseline": -0.24,
           "baseline_model": "ewam"
         }
       ]
@@ -195,13 +195,13 @@
           "baseline_model": "meteofrance_arpege_europe"
         },
         {
-          "date": "2026-10-23",
-          "obs_peak": 25.9,
-          "t_peak": "2026-10-23T07:00:00Z",
-          "ia_at_peak": 22.2096,
-          "baseline_at_peak": 24.7,
-          "peak_error_ia": -3.6904,
-          "peak_error_baseline": -1.2,
+          "date": "2026-12-19",
+          "obs_peak": 26.4,
+          "t_peak": "2026-12-20T07:00:00Z",
+          "ia_at_peak": 19.8416,
+          "baseline_at_peak": 16.51,
+          "peak_error_ia": -6.5584,
+          "peak_error_baseline": -9.89,
           "baseline_model": "meteofrance_arpege_europe"
         }
       ]
