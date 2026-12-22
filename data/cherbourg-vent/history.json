@@ -28550,12 +28550,24 @@
           "obs": 8.2,
           "ia": 6.9633,
           "baseline": 5.17
+        },
+        {
+          "t": "2026-12-22T17:00:00Z",
+          "obs": 7.1,
+          "ia": 5.9036,
+          "baseline": 4.61
+        },
+        {
+          "t": "2026-12-22T18:00:00Z",
+          "obs": 7.1,
+          "ia": 5.1581,
+          "baseline": 4.18
         }
       ],
-      "mae_ia": 0.8206,
-      "mae_baseline": 3.04,
-      "n_points": 31,
-      "max_lead_h": 34,
+      "mae_ia": 0.866,
+      "mae_baseline": 3.0197,
+      "n_points": 33,
+      "max_lead_h": 36,
       "pending": [
         {
           "t": "2026-12-21T07:00:00Z",
@@ -28571,16 +28583,6 @@
           "t": "2026-12-21T09:00:00Z",
           "ia": 3.7778,
           "baseline": 3.4
-        },
-        {
-          "t": "2026-12-22T17:00:00Z",
-          "ia": 5.9036,
-          "baseline": 4.61
-        },
-        {
-          "t": "2026-12-22T18:00:00Z",
-          "ia": 5.1581,
-          "baseline": 4.18
         },
         {
           "t": "2026-12-22T19:00:00Z",
@@ -28643,17 +28645,16 @@
           "baseline": 7.5
         }
       ],
-      "baseline_model": "meteofrance_arpege_europe",
       "peaks": {
-        "n": 31,
+        "n": 33,
         "events": 12,
         "hits": 11,
         "misses": 1,
         "false_alarms": 1,
-        "brier": 2.0997613700000004,
-        "brier_clim": 9.894005109999998,
-        "n_band": 31,
-        "covered": 23
+        "brier": 2.0997618700000005,
+        "brier_clim": 9.914366729999998,
+        "n_band": 33,
+        "covered": 25
       },
       "peaks_pending": {
         "threshold_p90": 10.9,
@@ -28673,16 +28674,6 @@
             "t": "2026-12-21T09:00:00Z",
             "p_exceed": 0.0001,
             "p90_upper": 5.2055
-          },
-          {
-            "t": "2026-12-22T17:00:00Z",
-            "p_exceed": 0.0007,
-            "p90_upper": 8.1321
-          },
-          {
-            "t": "2026-12-22T18:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": 7.2008
           },
           {
             "t": "2026-12-22T19:00:00Z",
@@ -28745,7 +28736,8 @@
             "p90_upper": 9.1713
           }
         ]
-      }
+      },
+      "baseline_model": "meteofrance_arpege_europe"
     }
   ]
 }
