@@ -27811,28 +27811,31 @@
           "obs": 8.7,
           "ia": 8.0619,
           "baseline": 6.95
-        }
-      ],
-      "mae_ia": 1.1181,
-      "mae_baseline": 1.4456,
-      "n_points": 36,
-      "max_lead_h": 36,
-      "pending": [
+        },
         {
           "t": "2026-12-28T19:00:00Z",
+          "obs": 10.1,
           "ia": 8.3032,
           "baseline": 7.76
         },
         {
           "t": "2026-12-28T20:00:00Z",
+          "obs": 6.6,
           "ia": 7.9877,
           "baseline": 7.22
         },
         {
           "t": "2026-12-28T21:00:00Z",
+          "obs": 6.6,
           "ia": 7.9158,
           "baseline": 6.8
-        },
+        }
+      ],
+      "mae_ia": 1.1475,
+      "mae_baseline": 1.4154,
+      "n_points": 39,
+      "max_lead_h": 39,
+      "pending": [
         {
           "t": "2026-12-28T22:00:00Z",
           "ia": 7.9297,
@@ -27879,15 +27882,14 @@
           "baseline": 8.25
         }
       ],
-      "baseline_model": "meteofrance_arpege_europe",
       "peaks": {
-        "n": 36,
+        "n": 39,
         "events": 2,
         "hits": 0,
         "misses": 2,
         "false_alarms": 1,
-        "brier": 2.5220683199999994,
-        "brier_clim": 1.96856336,
+        "brier": 2.5220684299999996,
+        "brier_clim": 2.00014364,
         "n_band": 0,
         "covered": 0
       },
@@ -27895,21 +27897,6 @@
         "threshold_p90": 12.6,
         "clim": 0.1026,
         "points": [
-          {
-            "t": "2026-12-28T19:00:00Z",
-            "p_exceed": 0.0003,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-28T20:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": null
-          },
-          {
-            "t": "2026-12-28T21:00:00Z",
-            "p_exceed": 0.0001,
-            "p90_upper": null
-          },
           {
             "t": "2026-12-28T22:00:00Z",
             "p_exceed": 0.0003,
@@ -27956,7 +27943,8 @@
             "p90_upper": null
           }
         ]
-      }
+      },
+      "baseline_model": "meteofrance_arpege_europe"
     }
   ]
 }
